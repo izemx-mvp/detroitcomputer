@@ -131,7 +131,6 @@ function BusinessPage() {
         </div>
       </PageHero>
 
-      {/* Advantages strip */}
       <section className="relative z-10 -mt-10">
         <div className="container-site">
           <Stagger className="grid grid-cols-2 gap-3 md:grid-cols-4">
