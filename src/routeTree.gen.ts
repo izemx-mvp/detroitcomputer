@@ -10,33 +10,258 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AProposRouteImport } from './routes/a-propos'
+import { Route as CatalogueRouteImport } from './routes/catalogue'
+import { Route as CgvRouteImport } from './routes/cgv'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DevisRouteImport } from './routes/devis'
+import { Route as EntreprisesRouteImport } from './routes/entreprises'
+import { Route as FavorisRouteImport } from './routes/favoris'
+import { Route as ListeDevisRouteImport } from './routes/liste-devis'
+import { Route as LivraisonRouteImport } from './routes/livraison'
+import { Route as MarquesRouteImport } from './routes/marques'
+import { Route as PanierRouteImport } from './routes/panier'
+import { Route as ServicesRouteImport } from './routes/services'
+import { Route as BlogIndexRouteImport } from './routes/blog/index'
+import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
+import { Route as CategorieSlugRouteImport } from './routes/categorie/$slug'
+import { Route as ProduitSlugRouteImport } from './routes/produit/$slug'
+import { Route as CategorieSlugSubRouteImport } from './routes/categorie/$slug_/$sub'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AProposRoute = AProposRouteImport.update({
+  id: '/a-propos',
+  path: '/a-propos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CatalogueRoute = CatalogueRouteImport.update({
+  id: '/catalogue',
+  path: '/catalogue',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CgvRoute = CgvRouteImport.update({
+  id: '/cgv',
+  path: '/cgv',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DevisRoute = DevisRouteImport.update({
+  id: '/devis',
+  path: '/devis',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EntreprisesRoute = EntreprisesRouteImport.update({
+  id: '/entreprises',
+  path: '/entreprises',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FavorisRoute = FavorisRouteImport.update({
+  id: '/favoris',
+  path: '/favoris',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ListeDevisRoute = ListeDevisRouteImport.update({
+  id: '/liste-devis',
+  path: '/liste-devis',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LivraisonRoute = LivraisonRouteImport.update({
+  id: '/livraison',
+  path: '/livraison',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MarquesRoute = MarquesRouteImport.update({
+  id: '/marques',
+  path: '/marques',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PanierRoute = PanierRouteImport.update({
+  id: '/panier',
+  path: '/panier',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategorieSlugRoute = CategorieSlugRouteImport.update({
+  id: '/categorie/$slug',
+  path: '/categorie/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProduitSlugRoute = ProduitSlugRouteImport.update({
+  id: '/produit/$slug',
+  path: '/produit/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategorieSlugSubRoute = CategorieSlugSubRouteImport.update({
+  id: '/categorie/$slug_/$sub',
+  path: '/categorie/$slug/$sub',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/catalogue': typeof CatalogueRoute
+  '/cgv': typeof CgvRoute
+  '/contact': typeof ContactRoute
+  '/devis': typeof DevisRoute
+  '/entreprises': typeof EntreprisesRoute
+  '/favoris': typeof FavorisRoute
+  '/liste-devis': typeof ListeDevisRoute
+  '/livraison': typeof LivraisonRoute
+  '/marques': typeof MarquesRoute
+  '/panier': typeof PanierRoute
+  '/services': typeof ServicesRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/categorie/$slug': typeof CategorieSlugRoute
+  '/produit/$slug': typeof ProduitSlugRoute
+  '/blog/': typeof BlogIndexRoute
+  '/categorie/$slug/$sub': typeof CategorieSlugSubRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/catalogue': typeof CatalogueRoute
+  '/cgv': typeof CgvRoute
+  '/contact': typeof ContactRoute
+  '/devis': typeof DevisRoute
+  '/entreprises': typeof EntreprisesRoute
+  '/favoris': typeof FavorisRoute
+  '/liste-devis': typeof ListeDevisRoute
+  '/livraison': typeof LivraisonRoute
+  '/marques': typeof MarquesRoute
+  '/panier': typeof PanierRoute
+  '/services': typeof ServicesRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/categorie/$slug': typeof CategorieSlugRoute
+  '/produit/$slug': typeof ProduitSlugRoute
+  '/blog': typeof BlogIndexRoute
+  '/categorie/$slug/$sub': typeof CategorieSlugSubRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/catalogue': typeof CatalogueRoute
+  '/cgv': typeof CgvRoute
+  '/contact': typeof ContactRoute
+  '/devis': typeof DevisRoute
+  '/entreprises': typeof EntreprisesRoute
+  '/favoris': typeof FavorisRoute
+  '/liste-devis': typeof ListeDevisRoute
+  '/livraison': typeof LivraisonRoute
+  '/marques': typeof MarquesRoute
+  '/panier': typeof PanierRoute
+  '/services': typeof ServicesRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/categorie/$slug': typeof CategorieSlugRoute
+  '/produit/$slug': typeof ProduitSlugRoute
+  '/blog/': typeof BlogIndexRoute
+  '/categorie/$slug_/$sub': typeof CategorieSlugSubRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/a-propos'
+    | '/catalogue'
+    | '/cgv'
+    | '/contact'
+    | '/devis'
+    | '/entreprises'
+    | '/favoris'
+    | '/liste-devis'
+    | '/livraison'
+    | '/marques'
+    | '/panier'
+    | '/services'
+    | '/blog/$slug'
+    | '/categorie/$slug'
+    | '/produit/$slug'
+    | '/blog/'
+    | '/categorie/$slug/$sub'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/a-propos'
+    | '/catalogue'
+    | '/cgv'
+    | '/contact'
+    | '/devis'
+    | '/entreprises'
+    | '/favoris'
+    | '/liste-devis'
+    | '/livraison'
+    | '/marques'
+    | '/panier'
+    | '/services'
+    | '/blog/$slug'
+    | '/categorie/$slug'
+    | '/produit/$slug'
+    | '/blog'
+    | '/categorie/$slug/$sub'
+  id:
+    | '__root__'
+    | '/'
+    | '/a-propos'
+    | '/catalogue'
+    | '/cgv'
+    | '/contact'
+    | '/devis'
+    | '/entreprises'
+    | '/favoris'
+    | '/liste-devis'
+    | '/livraison'
+    | '/marques'
+    | '/panier'
+    | '/services'
+    | '/blog/$slug'
+    | '/categorie/$slug'
+    | '/produit/$slug'
+    | '/blog/'
+    | '/categorie/$slug_/$sub'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AProposRoute: typeof AProposRoute
+  CatalogueRoute: typeof CatalogueRoute
+  CgvRoute: typeof CgvRoute
+  ContactRoute: typeof ContactRoute
+  DevisRoute: typeof DevisRoute
+  EntreprisesRoute: typeof EntreprisesRoute
+  FavorisRoute: typeof FavorisRoute
+  ListeDevisRoute: typeof ListeDevisRoute
+  LivraisonRoute: typeof LivraisonRoute
+  MarquesRoute: typeof MarquesRoute
+  PanierRoute: typeof PanierRoute
+  ServicesRoute: typeof ServicesRoute
+  BlogSlugRoute: typeof BlogSlugRoute
+  CategorieSlugRoute: typeof CategorieSlugRoute
+  ProduitSlugRoute: typeof ProduitSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
+  CategorieSlugSubRoute: typeof CategorieSlugSubRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +273,147 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/a-propos': {
+      id: '/a-propos'
+      path: '/a-propos'
+      fullPath: '/a-propos'
+      preLoaderRoute: typeof AProposRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/catalogue': {
+      id: '/catalogue'
+      path: '/catalogue'
+      fullPath: '/catalogue'
+      preLoaderRoute: typeof CatalogueRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cgv': {
+      id: '/cgv'
+      path: '/cgv'
+      fullPath: '/cgv'
+      preLoaderRoute: typeof CgvRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/devis': {
+      id: '/devis'
+      path: '/devis'
+      fullPath: '/devis'
+      preLoaderRoute: typeof DevisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/entreprises': {
+      id: '/entreprises'
+      path: '/entreprises'
+      fullPath: '/entreprises'
+      preLoaderRoute: typeof EntreprisesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/favoris': {
+      id: '/favoris'
+      path: '/favoris'
+      fullPath: '/favoris'
+      preLoaderRoute: typeof FavorisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/liste-devis': {
+      id: '/liste-devis'
+      path: '/liste-devis'
+      fullPath: '/liste-devis'
+      preLoaderRoute: typeof ListeDevisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/livraison': {
+      id: '/livraison'
+      path: '/livraison'
+      fullPath: '/livraison'
+      preLoaderRoute: typeof LivraisonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/marques': {
+      id: '/marques'
+      path: '/marques'
+      fullPath: '/marques'
+      preLoaderRoute: typeof MarquesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/panier': {
+      id: '/panier'
+      path: '/panier'
+      fullPath: '/panier'
+      preLoaderRoute: typeof PanierRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/categorie/$slug': {
+      id: '/categorie/$slug'
+      path: '/categorie/$slug'
+      fullPath: '/categorie/$slug'
+      preLoaderRoute: typeof CategorieSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/produit/$slug': {
+      id: '/produit/$slug'
+      path: '/produit/$slug'
+      fullPath: '/produit/$slug'
+      preLoaderRoute: typeof ProduitSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/categorie/$slug_/$sub': {
+      id: '/categorie/$slug_/$sub'
+      path: '/categorie/$slug/$sub'
+      fullPath: '/categorie/$slug/$sub'
+      preLoaderRoute: typeof CategorieSlugSubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AProposRoute: AProposRoute,
+  CatalogueRoute: CatalogueRoute,
+  CgvRoute: CgvRoute,
+  ContactRoute: ContactRoute,
+  DevisRoute: DevisRoute,
+  EntreprisesRoute: EntreprisesRoute,
+  FavorisRoute: FavorisRoute,
+  ListeDevisRoute: ListeDevisRoute,
+  LivraisonRoute: LivraisonRoute,
+  MarquesRoute: MarquesRoute,
+  PanierRoute: PanierRoute,
+  ServicesRoute: ServicesRoute,
+  BlogSlugRoute: BlogSlugRoute,
+  CategorieSlugRoute: CategorieSlugRoute,
+  ProduitSlugRoute: ProduitSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
+  CategorieSlugSubRoute: CategorieSlugSubRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

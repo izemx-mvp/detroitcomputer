@@ -23,6 +23,7 @@ export const navItems = [
   { label: "Entreprises", to: "/entreprises" },
   { label: "Services", to: "/services" },
   { label: "Marques", to: "/marques" },
+  { label: "Blog", to: "/blog" },
   { label: "À propos", to: "/a-propos" },
   { label: "Contact", to: "/contact" },
 ] as const;
