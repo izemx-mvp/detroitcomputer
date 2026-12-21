@@ -202,6 +202,6 @@ export const products: Product[] = rawProducts.map((raw, index) => {
       { label: "Référence", value: raw.reference },
       { label: "Disponibilité", value: "À confirmer auprès de l'équipe" },
     ],
-    description: `${raw.name} : une référence ${raw.categoryName?.toLowerCase?.() ?? "informatique"} à choisir selon votre usage. Contactez l'équipe Detroit Computer pour vérifier la disponibilité et obtenir un conseil adapté.`,
+    description: `${raw.name} : une référence ${category?.name.toLowerCase() ?? "informatique"} à choisir selon votre usage. Contactez l'équipe Detroit Computer pour vérifier la disponibilité et obtenir un conseil adapté.`,
   };
 });
